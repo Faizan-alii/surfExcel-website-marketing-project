@@ -1,0 +1,11 @@
+age,rating,frequency,satisfaction,feedback,date
+25,5,Daily,High,Great app!,2023-01-01
+30,4,Weekly,Medium,Needs more features,2023-01-02
+45,3,Monthly,Low,Too complex,2023-01-03
+,,Daily,Medium,,2023-01-04
+22,5,Weekly,High,Love it,2023-01-05
+35,4,Monthly,High,Good but slow,2023-01-06
+28,2,Daily,Low,Crashes often,2023-01-07
+40,,Weekly,Medium,Okay,2023-01-08
+50,5,Monthly,High,Perfect for my needs,2023-01-09
+33,4,Daily,High,Very useful,2023-01-10
